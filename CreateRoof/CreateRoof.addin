@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>CreateRoof - Command 1</Text>
+    <Description>Some description</Description>
+    <Assembly>CreateRoof\CreateRoof.dll</Assembly>
+    <FullClassName>CreateRoof.Command1</FullClassName>
+    <ClientId>90fed1bf-62ec-43c0-bfd9-b0689fd1cac2</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>CreateRoof - Command 2</Text>
+    <Description>Some description</Description>
+    <Assembly>CreateRoof\CreateRoof.dll</Assembly>
+    <FullClassName>CreateRoof.Command2</FullClassName>
+    <ClientId>291f3db3-6b04-41aa-bfa7-c21f36ab5fcd</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>CreateRoof</Name>
+    <Assembly>CreateRoof\CreateRoof.dll</Assembly>
+    <FullClassName>CreateRoof.App</FullClassName>
+    <ClientId>2e3c6964-4a0b-47a4-97d2-719d36cbe5f0</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+</RevitAddIns>
